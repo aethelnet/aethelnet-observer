@@ -1,44 +1,39 @@
-# Aethelnet Observer
+# Aethelnet Epistemic Observer (Live Sandbox & Frontend)
 
-The **Aethelnet Observer** is the active telemetry dashboard, visualizer, and satellite execution layer for the Aethelnet LGNN Swarm.
+[![Live Sandbox](https://img.shields.io/badge/Live_Sandbox-aethelburg.network-16a34a.svg)](https://aethelburg.network)
+[![Backend: Aethelnet Node](https://img.shields.io/badge/Backend-aethelnet--node-009688.svg)](https://github.com/aethelnet/aethelnet-node)
+[![Kernel: Aethelnet Core](https://img.shields.io/badge/Kernel-aethelnet--core-1f5c4b.svg)](https://github.com/aethelnet/aethelnet-core)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](LICENSE)
 
-While the core physics engine (Liquid Graph Neural Networks) resides in `aethelnet-core` and the master prime node in `auratic-systems-prime`, the Observer acts as the decentralized eye of the swarm. It connects to the network via the `aethelnet-sdk` and provides real-time insights into the topological state of the graph.
+> **Interactive Live Sandbox (in-browser, zero login or install required):** **[https://aethelburg.network](https://aethelburg.network)**
 
-## Architecture
+**Aethelnet Epistemic Observer** is the browser-based inspection and verification frontend for **[Aethelnet Node](https://github.com/aethelnet/aethelnet-node)** — a local-first epistemic knowledge graph and Model Context Protocol (MCP) memory server.
 
-The Observer serves two primary functions:
-1. **Satellite Node (Python):** Located in `src-python/`, the satellite node utilizes the Aethelnet SDK (`SwarmNode`) to connect to the P2P mesh. It processes incoming ticks, evaluates chaotic divergence (Butterfly Sensors), and executes trade orders via decentralized brokers (Binance, Alpaca, Hyperliquid).
-2. **Telemetry Dashboard (Frontend):** A high-performance WebGL / Vue 3 interface that visualizes the network state, including the CodeSpider Blueprint Engine, rendering complex topologies as a 3D WebGL Galaxy.
+---
 
-## Getting Started
+## Core Capabilities
 
-### 1. Python Satellite Node
-The satellite node actively listens to the swarm and provides execution capabilities.
-```bash
-cd src-python
-pip install -r requirements.txt
-# Ensure aethelnet-sdk is installed
-python main.py
-```
+- **Interactive Conflict & Provenance Graph**: Visualizes directed, source-attributed knowledge graphs across multiple domains — including biomedical variant conflicts (`ClinVar` oncology case) and historical provenance disputes (`Project Echo` colonial restitution case).
+- **4-Tier Epistemic Weighting & Arbitration**: Inspects verbatim evidence quotes, source tiers, authorship provenance, and deterministic contradiction verdicts (`DECISIVE LEAD` vs. `DEADLOCK` for Human-in-the-Loop review).
+- **Deterministic Offline `SHA-256` State Root Verification**: Verifies canonical off-chain `NIST SHA-256` graph digests and exports portable offline evidence archives directly from the browser — with zero cloud lock-in and zero blockchain dependencies.
 
-### 2. Web Interface
-The frontend provides the visual canvas for the network state.
+---
+
+## Local Development
+
 ```bash
 npm install
 npm run dev
 ```
 
-### 3. Connecting to a node that uses a token
-An aethelnet-node with `AETHELNET_AUTH_TOKEN` set (always the case for nodes reachable from the network) only accepts write requests that carry that token. Open the System Logs HUD (`` ` `` or `Ctrl+L`) and paste the token into **NODE TOKEN**, or put `VITE_AETHELNET_TOKEN=...` in `.env.local` (git-ignored). The token stays in this browser's localStorage and is only sent to the node's API.
-
-A node started locally with `./start_node.sh` (bound to `127.0.0.1`, no token) works without this step.
-
-## Galaxy Blueprint View
-The Observer includes the massive **CodeSpider Blueprint Engine**.
-You can open the Command Palette (`Cmd+K` or `/`) and type **"Load System Blueprint"** to instantly render the backend node's 181,000+ file/function dependencies as a 3D WebGL Galaxy using Three.js.
-
-## Documentation
-Extensive architectural evaluations, API mappings, and design system decisions are located in the `docs/` directory.
+To connect the frontend to a local `aethelnet-node` daemon running on `http://127.0.0.1:8001` with bearer-token authentication enabled, paste your agent token in the UI token prompt or set `VITE_AETHELNET_TOKEN=...` in a git-ignored `.env.local` file.
 
 ---
-*Built by the Aethelnet Team. Open Source. Decentralized. Sovereign.*
+
+## Ecosystem
+
+- **[aethelnet-node](https://github.com/aethelnet/aethelnet-node)** — Local-first FastAPI + SQLite WAL knowledge graph & 8-tool MCP memory server.
+- **[aethelnet-core](https://github.com/aethelnet/aethelnet-core)** — Continuous-time graph dynamics, epistemic weighting math, and reproducible recall benchmarks.
+- **[project-echo](https://github.com/aethelnet/project-echo)** — Zero-Docker open-source provenance and restitution research workbench ([echo.aethelburg.network](https://echo.aethelburg.network)).
+
+*License: GNU Affero General Public License v3.0 (`AGPL-3.0`)*
