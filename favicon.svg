@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- Aethelnet Multigraph Constellation -->
-  <line x1="32" y1="12" x2="14" y2="46" class="fg-stroke" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
-  <line x1="32" y1="12" x2="50" y2="46" class="fg-stroke" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
-  <line x1="14" y1="46" x2="50" y2="46" class="fg-stroke" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
-  <line x1="32" y1="12" x2="32" y2="34" class="fg-stroke" stroke="#0F172A" stroke-width="2.5"/>
-  <line x1="14" y1="46" x2="32" y2="34" class="fg-stroke" stroke="#0F172A" stroke-width="2.5"/>
-  <line x1="50" y1="46" x2="32" y2="34" class="fg-stroke" stroke="#0F172A" stroke-width="2.5"/>
+  <!-- Architect's Drafting Desk Tile (Crisp on Light & Dark Browser Tabs) -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1E2430"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="12.5" stroke="#334155" stroke-width="1.5"/>
 
-  <circle cx="32" cy="12" r="5.5" class="fg-fill" fill="#0F172A"/>
-  <circle cx="14" cy="46" r="5.5" class="fg-fill" fill="#0F172A"/>
-  <circle cx="50" cy="46" r="5.5" class="fg-fill" fill="#0F172A"/>
+  <!-- Subtle Drafting Grid Corner Dots -->
+  <circle cx="13" cy="13" r="1.2" fill="#475569"/>
+  <circle cx="51" cy="13" r="1.2" fill="#475569"/>
+  <circle cx="13" cy="51" r="1.2" fill="#475569"/>
+  <circle cx="51" cy="51" r="1.2" fill="#475569"/>
 
-  <circle cx="32" cy="34" r="7" fill="#059669"/>
-  <circle cx="32" cy="34" r="2.75" fill="#FFFFFF"/>
+  <!-- Multigraph Edges (Primary Evidence + Parallel Contested Claim Arc) -->
+  <line x1="32" y1="15" x2="17" y2="45" stroke="#FAFBFD" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="32" y1="15" x2="47" y2="45" stroke="#FAFBFD" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M17 45 Q32 37 47 45" stroke="#60A5FA" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M17 45 Q32 53 47 45" stroke="#EF5350" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 3"/>
 
-  <style>
-    .fg-stroke { stroke: #0F172A; }
-    .fg-fill { fill: #0F172A; }
-    @media (prefers-color-scheme: dark) {
-      .fg-stroke { stroke: #F8FAFC; }
-      .fg-fill { fill: #F8FAFC; }
-    }
-  </style>
+  <!-- Outer Entity Nodes -->
+  <circle cx="32" cy="15" r="5.5" fill="#2557BD" stroke="#FAFBFD" stroke-width="2.4"/>
+  <circle cx="17" cy="45" r="5" fill="#FAFBFD"/>
+  <circle cx="47" cy="45" r="5" fill="#FAFBFD"/>
+
+  <!-- Focal Verification Core -->
+  <circle cx="32" cy="34" r="4.5" fill="#60A5FA" stroke="#1E2430" stroke-width="2"/>
 </svg>
